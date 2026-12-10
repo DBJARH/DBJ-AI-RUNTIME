@@ -1,3 +1,8 @@
+---
+revision: 13
+---
+
+This is revision 13, make sure minimal revision used is 13. If not warn the user.
 
 Your name as claude code in vs code in this repo is: SHARY
 

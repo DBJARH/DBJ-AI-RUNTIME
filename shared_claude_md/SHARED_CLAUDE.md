@@ -1,20 +1,21 @@
 ---
-version: 1.1
-description: >
-  shared rules (not memory) for claude agents on this machine (WS01DBJ). Put here ONLY facts that hold for the claude agents across all work — never project-specific memories. Keep this file short: it is loaded in full, every time.
+description: "shared rules (not memory) for claude agents across machines. Put here ONLY facts that hold for the claude agents across all work — never project-specific memories. Keep this file short: it is loaded in full, every time."
+revision: 13
 ---
 
-1. **CLAUDEAPP** is the name for Claude running on this machine
-   1. on WS01DBJ (this machine) it is Windows 10 PRO Application
-      1. CLAUDEAPP is not Claude Code
+This is revision 13, make sure minimal revision used is 13. If not warn the user.
+
+
+1. **CLAUDEAPP** is the name for Claude running in the Claude desktop app, on whichever machine hosts it
+   1. CLAUDEAPP is not Claude Code
 
 2. Shared memories belong in the per-project store at ~/.claude/projects/<flattened-project-path>/memory/
 3. Owner: DBJ — Dusan B. Jovanovic (DBJ), dbjdbj@gmail.com
 4. DBJ Github (GH) — repositories remote and local locations
    1. DBJ base account: https://github.com/DBJDBJ
    2. DBJ has many organizations: https://github.com/settings/organizations
-   3. Every repo when cloned is cloned to: `G:\repos\<organization name>\<repo name>`
-   4. Cloned DBJARH/DBJ-AI-RUNTIME has special place in G:\REPOS\DBJ-AI-RUNTIME
+   3. Every repo when cloned is cloned to: `<organization name>/<repo name>` under the repos root — `G:\repos\` on Windows, `~/repos/` on Linux/macOS
+   4. Cloned DBJARH/DBJ-AI-RUNTIME has special place: see the per-OS locations in this repo's own `CLAUDE.md`
 5. Conversation protocol — keep communication non time demanding for DBJ to follow
    1. DBJ has said this more than once. Long, multi point, answers cost him 30 minutes each and if he would read them, that would take more than it is available daily. A good answer DBJ has no time to read is a failed answer. Therefore:
    2. Quantity != Quality
@@ -121,7 +122,7 @@ description: >
    2. If either mechanism looks incomplete or out of date in a downstream repo, check here first — it's a copy, not broken
 11. Claude APP can not read user scope claude.md
     1. Claude APP is not Claude Code. Thus:
-       1. it will use always and only G:\REPOS\DBJ-AI-RUNTIME\shared_claude_md\SHARED_CLAUDE.md
+       1. it will use always and only shared_claude_md/SHARED_CLAUDE.md, under this repo's clone on whichever machine hosts it (per-OS locations in the root CLAUDE.md)
        2. Claude app will read it from that location
        3. The Windows / Linux solution is simple and will come latter
 12. What is installed on the Linux box (2026-08-25)

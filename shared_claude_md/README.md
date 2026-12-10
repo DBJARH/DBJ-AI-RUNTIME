@@ -1,6 +1,9 @@
 ---
-version: 0.1
+revision: 13
 ---
+
+This is revision 13, make sure minimal revision used is 13. If not warn the user.
+
 
 # user_scope
 
